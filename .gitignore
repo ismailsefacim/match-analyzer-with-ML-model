@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Venv & notebooks
+venv/
+*.ipynb_checkpoints/
+
+# OS
+.DS_Store
+__MACOSX/
+
+# Model/artifacts (istersen repoda tutma)
+# model/*.pkl
+
+# Logs & temp
+*.log
+*.tmpvenv/
